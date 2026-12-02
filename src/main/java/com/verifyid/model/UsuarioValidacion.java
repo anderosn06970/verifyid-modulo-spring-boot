@@ -1,4 +1,4 @@
-﻿package com.verifyid.model;
+package com.verifyid.model;
 
 /**
  * Representa un registro de validacion de identidad en el sistema VERIFYID.

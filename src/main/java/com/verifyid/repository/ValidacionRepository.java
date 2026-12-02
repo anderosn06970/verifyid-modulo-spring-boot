@@ -1,4 +1,4 @@
-﻿package com.verifyid.repository;
+package com.verifyid.repository;
 
 import com.verifyid.model.UsuarioValidacion;
 import java.sql.ResultSet;

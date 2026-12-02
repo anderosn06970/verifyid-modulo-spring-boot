@@ -1,4 +1,4 @@
-﻿package com.verifyid.controller;
+package com.verifyid.controller;
 
 import com.verifyid.model.UsuarioValidacion;
 import com.verifyid.service.ValidacionService;

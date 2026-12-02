@@ -1,4 +1,4 @@
-﻿package com.verifyid.service;
+package com.verifyid.service;
 
 import com.verifyid.model.UsuarioValidacion;
 import com.verifyid.repository.ValidacionRepository;
@@ -24,10 +24,6 @@ public class ValidacionService {
 
     /**
      * Valida los datos de entrada y registra una nueva validacion de identidad.
-     *
-     * @param validacion objeto con los datos de validacion a registrar
-     * @return registro normalizado y guardado
-     * @throws IllegalArgumentException si alguna regla de formato, longitud o estado falla
      */
     public UsuarioValidacion registrarValidacion(UsuarioValidacion validacion) {
         if (validacion == null) {
@@ -70,9 +66,6 @@ public class ValidacionService {
 
     /**
      * Consulta todas las validaciones o filtra por numero de documento si se suministra.
-     *
-     * @param documento filtro opcional por numero de documento
-     * @return lista de registros encontrados
      */
     public List<UsuarioValidacion> consultarValidaciones(String documento) {
         if (documento != null && !documento.trim().isEmpty()) {
